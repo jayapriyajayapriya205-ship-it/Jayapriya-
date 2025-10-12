@@ -1,0 +1,17 @@
+student = {"name": "Priya", "age": 20, "course": "AI"}
+
+values = list(student.values())
+
+i = 0
+while i < len(values):
+    print(values[i])
+    i += 1
+
+
+
+
+Output 
+
+Priya
+20
+AI
